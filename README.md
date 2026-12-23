@@ -2,9 +2,9 @@
 
 # Hey, I'm Korzhik
 
-Game development is my main focus. I especially enjoy working on the rules behind a player's decisions. Should you spend your last mana on healing, or try to end the fight this turn?
+I build games about decisions. In Farmnomic, the grain you sell today could feed your animals tomorrow. In Last Stand, you choose between taking out one fast enemy and hitting a group near your tower.
 
-I build games in **C++**, experiment with algorithms in **Python**, and work on backend projects in **Java**.
+**Languages** · `C++` · `C#` · `Python` · `Java`
 
 [Telegram](https://t.me/k0rzhiik) · [All repositories](https://github.com/korzhik-official?tab=repositories)
 
