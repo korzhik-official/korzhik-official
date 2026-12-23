@@ -28,12 +28,13 @@ Assemble a party of warriors, mages and healers. Equip your heroes, manage their
 
 Play against a dealer who draws until reaching 17. The deck starts at six, and an ace switches from 11 to 1 if your hand would go over 21.
 
-## `02` / Algorithms & backend
+## `02` / Algorithms, backend & tools
 
 | Project | Stack | What it does |
 | :--- | :--- | :--- |
 | [Search Algorithms](https://github.com/korzhik-official/search-algorithms) | Python | Compares four search strategies on the same task of reversing a sequence. |
 | [Book API](https://github.com/korzhik-official/bookapi) | Java, Spring Boot, PostgreSQL | Provides a REST API for managing a book catalog. |
+| [Task Planner](https://github.com/korzhik-official/todo-java-console) | Java, Jackson | Tracks tasks and due dates in the terminal and saves them to JSON. |
 
 ---
 
