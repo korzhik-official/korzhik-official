@@ -10,6 +10,10 @@ I build games about decisions. In Farmnomic, the grain you sell today could feed
 
 ## `01` / Games
 
+### [Farmnomic](https://github.com/korzhik-official/farmnomic) · `C++` · `Windows`
+
+Grow wheat, raise livestock and turn 500 gold into 10,000. Selling more of a product lowers its price next turn, so timing matters as much as production.
+
 ### [Console RPG](https://github.com/korzhik-official/rpg_console) · `C++` · In development
 
 Assemble a party of warriors, mages and healers. Equip your heroes, manage their mana and take on custom enemies in turn-based battles.
